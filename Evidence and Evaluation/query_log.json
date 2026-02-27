@@ -1,0 +1,326 @@
+[
+  {
+    "id": "e08cfacc-0c7c-48a8-b7c6-bc7c6e828e4a",
+    "timestamp": "2026-02-27T14:02:08.809988+00:00",
+    "question": "can you explain and summarize this paper like a one paragraph Literature Summary - The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+    "local_llm": {
+      "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "thinking_process": [
+        "Step 1: Loaded FAISS vector store from 'Embeddings'.",
+        "Step 2: Retrieved top 10 chunks via semantic search for the query.",
+        "Step 3: Collected context from 10 chunks across 2 relevant document(s): ['P1.pdf', 'P8.pdf'].",
+        "Step 4: Loaded local LLM model TinyLlama/TinyLlama-1.1B-Chat-v1.0 on CPU.",
+        "Step 5: Constructed system + user prompt with retrieved context.",
+        "Step 6: Generated initial answer using greedy decoding (do_sample=False)."
+      ],
+      "initial_answer": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery is a paper that introduces a new framework for fully automated scientific discovery in machine learning research. The paper describes the first end-to-end system that leverages frontier language models (LLMs) to generate research ideas, implement and execute experiments, search for related works, and produce comprehensive research papers. The system is designed to be safe and consistent with our values, and it is demonstrated through a first demonstration of its capabilities. The paper also highlights the benefits of human scientists to also benefit from what is learned, and it suggests expanding the framework to other scientific domains. The paper provides a one-paragraph Literature Summary that summarizes the key points of the paper."
+    },
+    "sources": [
+      "P1.pdf",
+      "P8.pdf"
+    ],
+    "gemini_judge": {
+      "model": "gemini-2.5-flash",
+      "thinking_process": [
+        "Step 1: Received initial answer from local TinyLlama model.",
+        "Step 2: Constructed evaluation prompt with original query, retrieved context, and initial answer.",
+        "Step 3: Sent evaluation prompt to Gemini 2.5 Flash for judging.",
+        "Step 4: Parsed Gemini response to determine if initial answer is PERFECT or needs refinement.",
+        "Step 5: Initial answer was NOT perfect. Gemini provided a refined answer."
+      ],
+      "final_answer": "\"The AI Scientist\" introduces the first end-to-end framework for fully automated scientific discovery, demonstrated initially in machine learning research. This system leverages frontier LLMs to autonomously generate research ideas, implement and execute experiments, search for related works, and produce comprehensive research papers. It integrates stages of ideation, experimentation, and iterative refinement, including writing code, executing experiments, generating results (numerical scores and visual summaries), explaining and summarizing them in a LaTeX report, and creating automated reviews for improvement or feedback. The aim is to replicate the human scientific process in an automated and scalable manner, envisioning AI Research Agents capable of independent scientific inquiry and dissemination, while ensuring consistency with values."
+    }
+  },
+  {
+    "id": "2286ee6d-7d8e-4541-9bf8-e06e69f7ac64",
+    "timestamp": "2026-02-27T14:04:56.376448+00:00",
+    "question": "can you explain and summarize this paper like a one paragraph Literature Summary - SCIAGENTS: AUTOMATING SCIENTIFIC DISCOVERY THROUGH MULTI-AGENT INTELLIGENT GRAPH REASONING",
+    "local_llm": {
+      "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "thinking_process": [
+        "Step 1: Loaded FAISS vector store from 'Embeddings'.",
+        "Step 2: Retrieved top 10 chunks via semantic search for the query.",
+        "Step 3: Collected context from 10 chunks across 1 relevant document(s): ['P2.pdf'].",
+        "Step 4: Loaded local LLM model TinyLlama/TinyLlama-1.1B-Chat-v1.0 on CPU.",
+        "Step 5: Constructed system + user prompt with retrieved context.",
+        "Step 6: Generated initial answer using greedy decoding (do_sample=False)."
+      ],
+      "initial_answer": "The paper \"SciAgents: Automating scientific discovery through multi-agent intelligent graph reasoning\" by Alireza Ghafarollahi and Markus J. Buehler presents a multi-agent system for graph-based reasoning and scientific discovery. The system is designed to automate the scientific discovery process by leveraging a comprehensive knowledge graph developed from scientific papers. The key components of the system include an Ontologist, an Ontology Engine, and a Graph Reasoning Agent. The paper discusses two approaches for generating novel scientific hypotheses based on the key concepts and relationships retrieved from the comprehensive knowledge graph. The paper also presents a visual overview of the system and its results, including detailed text and additional concepts. The paper highlights the advantages of using a multi-agent system for graph-based reasoning, including consistency and reliability, and the potential for adapting dynamically to the evolving research context. The paper also acknowledges support from various organizations, including the US Department of Energy, the US Department of Agriculture, and the MIT-IBM Watson AI Lab."
+    },
+    "sources": [
+      "P2.pdf"
+    ],
+    "gemini_judge": {
+      "model": "gemini-2.5-flash",
+      "thinking_process": [
+        "Step 1: Received initial answer from local TinyLlama model.",
+        "Step 2: Constructed evaluation prompt with original query, retrieved context, and initial answer.",
+        "Step 3: Sent evaluation prompt to Gemini 2.5 Flash for judging.",
+        "Step 4: Parsed Gemini response to determine if initial answer is PERFECT or needs refinement.",
+        "Step 5: Initial answer was NOT perfect. Gemini provided a refined answer."
+      ],
+      "final_answer": "The paper \"SciAgents: Automating scientific discovery through multi-agent intelligent graph reasoning\" by Alireza Ghafarollahi and Markus J. Buehler presents a multi-agent system designed to automate scientific discovery. This system leverages a comprehensive knowledge graph developed from scientific papers to retrieve key concepts and relationships, guiding a team of specialized agents in generating novel scientific hypotheses. The paper outlines two distinct strategies for this process: one based on pre-programmed AI-AI interactions for consistency and reliability, and another using a fully automated, flexible framework that dynamically adapts to evolving research contexts. An Ontologist agent specifically defines key concepts. The system is demonstrated to produce detailed, well-organized documentation of research development, with the aim of enhancing the accuracy, impact, and relevance of scientific discoveries through methodologically sound and well-informed hypotheses."
+    }
+  },
+  {
+    "id": "8d1c1528-999f-4fc9-bc06-7239241334b8",
+    "timestamp": "2026-02-27T14:06:38.836196+00:00",
+    "question": "can you explain and summarize this paper like a one paragraph Literature Summary - PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
+    "local_llm": {
+      "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "thinking_process": [
+        "Step 1: Loaded FAISS vector store from 'Embeddings'.",
+        "Step 2: Retrieved top 10 chunks via semantic search for the query.",
+        "Step 3: Collected context from 10 chunks across 3 relevant document(s): ['P3.pdf', 'P2.pdf', 'P8.pdf'].",
+        "Step 4: Loaded local LLM model TinyLlama/TinyLlama-1.1B-Chat-v1.0 on CPU.",
+        "Step 5: Constructed system + user prompt with retrieved context.",
+        "Step 6: Generated initial answer using greedy decoding (do_sample=False)."
+      ],
+      "initial_answer": "Large Language Models (LLMs) suffer from hallucinations and uninterpretability, making it difficult to assess their accuracy without ground-truth. Retrieval-Augmented Generation (RAG) models have been proposed to reduce hallucinations and provide provenance for how an answer was generated. PaperQA, a RAG agent for answering scientific questions, generates answers using retrieval and synthesis of information from full-text scientific papers across the literature. PaperQA exceeds performance of existing LLMs and LLM agents on current science QA benchmarks, and to push the field closer to how humans perform research on scientific literature, LitQA, a more complex benchmark, requires retrieval and synthesis of information from full-text scientific papers across the literature. PaperQA's matches expert human researchers on LitQA. PaperQA's ability to dynamically use RAG tools, retrieve full-text papers, and iterate on the answer through the agent's decision-making is demonstrated through LitQA's benchmark. PaperQA's modular components, finding papers relevant to the given question, gathering text from those papers, and generating an answer with references, are evaluated on standard multiple-choice datasets for evaluating LLMs. PaperQA's ability to retrieve information outside of the provided context and synthesize information from multiple full-text research papers is demonstrated through LitQA's benchmark. PaperQA's ability to generate a Literature Summary is demonstrated through a question about can you explain and summarize this paper like a one paragraph Literature Summary."
+    },
+    "sources": [
+      "P3.pdf",
+      "P2.pdf",
+      "P8.pdf"
+    ],
+    "gemini_judge": {
+      "model": "gemini-2.5-flash",
+      "thinking_process": [
+        "Step 1: Received initial answer from local TinyLlama model.",
+        "Step 2: Constructed evaluation prompt with original query, retrieved context, and initial answer.",
+        "Step 3: Sent evaluation prompt to Gemini 2.5 Flash for judging.",
+        "Step 4: Parsed Gemini response to determine if initial answer is PERFECT or needs refinement.",
+        "Step 5: Initial answer was NOT perfect. Gemini provided a refined answer."
+      ],
+      "final_answer": "PaperQA is a Retrieval-Augmented Generative (RAG) agent designed to overcome Large Language Model (LLM) limitations, such as hallucinations and uninterpretability, in scientific research. This agent performs information retrieval across full-text scientific articles, assesses source relevance, and uses a modular RAG approach to dynamically and iteratively generate answers with references. PaperQA exceeds the performance of existing LLMs and agents on current science QA benchmarks. The paper also introduces LitQA, a more complex benchmark requiring retrieval and synthesis from full-text scientific papers, on which PaperQA matches the accuracy of expert human researchers. Notably, PaperQA demonstrated a 0% rate of hallucinated citations, compared to 40-60% for other LLMs, and proved more cost-efficient than humans."
+    }
+  },
+  {
+    "id": "25e95384-6ede-486b-8c75-e7d1814e25af",
+    "timestamp": "2026-02-27T14:11:10.793648+00:00",
+    "question": "can you explain and summarize this paper like a one paragraph Literature Summary - ChemCrow: Augmenting large-language models with chemistry tools",
+    "local_llm": {
+      "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "thinking_process": [
+        "Step 1: Loaded FAISS vector store from 'Embeddings'.",
+        "Step 2: Retrieved top 10 chunks via semantic search for the query.",
+        "Step 3: Collected context from 10 chunks across 3 relevant document(s): ['P4.pdf', 'P9.pdf', 'P1.pdf'].",
+        "Step 4: Loaded local LLM model TinyLlama/TinyLlama-1.1B-Chat-v1.0 on CPU.",
+        "Step 5: Constructed system + user prompt with retrieved context.",
+        "Step 6: Generated initial answer using greedy decoding (do_sample=False)."
+      ],
+      "initial_answer": "Large-language models (LLMs) have recently shown strong performance in tasks across domains, but struggle with chemistry-related problems. Moreover, these models lack access to external knowledge sources, limiting their usefulness in scientiﬁc applications. In this study, we introduce ChemCrow, an LLM chemistry agent designed to accomplish tasks across organic synthesis, drug discovery, and materials design. By integrating 13 expert-designed tools, ChemCrow augments the LLM performance in chemistry, and new capabilities emerge. Our evaluation, including both LLM and expert human assessments, demonstrates ChemCrow’s effectiveness in automating a diverse set of chemical tasks. Surprisingly, we find that GPT-4 as an evaluator cannot distinguish between clearly wrong GPT-4 completions and GPT-4 + ChemCrow performance. There is a signiﬁcant risk of misuse of tools like ChemCrow and we discuss their potential harms. Employed responsibly, ChemCrow not only aids expert chemists and lowers barriers for non-experts, but also fosters scientiﬁc advancement by bridging the gap between experimental and computational chemistry."
+    },
+    "sources": [
+      "P4.pdf",
+      "P9.pdf",
+      "P1.pdf"
+    ],
+    "gemini_judge": {
+      "model": "gemini-2.5-flash",
+      "thinking_process": [
+        "Step 1: Received initial answer from local TinyLlama model.",
+        "Step 2: Constructed evaluation prompt with original query, retrieved context, and initial answer.",
+        "Step 3: Sent evaluation prompt to Gemini 2.5 Flash for judging.",
+        "Step 4: Parsed Gemini response to determine if initial answer is PERFECT or needs refinement.",
+        "Step 5: Initial answer was judged as PERFECT. No refinement needed."
+      ],
+      "final_answer": "Large-language models (LLMs) have recently shown strong performance in tasks across domains, but struggle with chemistry-related problems. Moreover, these models lack access to external knowledge sources, limiting their usefulness in scientiﬁc applications. In this study, we introduce ChemCrow, an LLM chemistry agent designed to accomplish tasks across organic synthesis, drug discovery, and materials design. By integrating 13 expert-designed tools, ChemCrow augments the LLM performance in chemistry, and new capabilities emerge. Our evaluation, including both LLM and expert human assessments, demonstrates ChemCrow’s effectiveness in automating a diverse set of chemical tasks. Surprisingly, we find that GPT-4 as an evaluator cannot distinguish between clearly wrong GPT-4 completions and GPT-4 + ChemCrow performance. There is a signiﬁcant risk of misuse of tools like ChemCrow and we discuss their potential harms. Employed responsibly, ChemCrow not only aids expert chemists and lowers barriers for non-experts, but also fosters scientiﬁc advancement by bridging the gap between experimental and computational chemistry."
+    }
+  },
+  {
+    "id": "d0c1568a-34ba-465b-b1c3-cbdbc92c5b1e",
+    "timestamp": "2026-02-27T14:12:23.693156+00:00",
+    "question": "can you explain and summarize this paper like a one paragraph Literature Summary - Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "local_llm": {
+      "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "thinking_process": [
+        "Step 1: Loaded FAISS vector store from 'Embeddings'.",
+        "Step 2: Retrieved top 10 chunks via semantic search for the query.",
+        "Step 3: Collected context from 10 chunks across 5 relevant document(s): ['P5.pdf', 'P4.pdf', 'P9.pdf', 'P3.pdf', 'P1.pdf'].",
+        "Step 4: Loaded local LLM model TinyLlama/TinyLlama-1.1B-Chat-v1.0 on CPU.",
+        "Step 5: Constructed system + user prompt with retrieved context.",
+        "Step 6: Generated initial answer using greedy decoding (do_sample=False)."
+      ],
+      "initial_answer": "The paper \"Toolformer: Language Models Can Teach Themselves to Use Tools\" by Timo Schick, Jane Dwivedi-Yu, Roberto Dessì, et al. Introduces a new model called Toolformer that can teach itself to use external tools by incorporating them into its training data. The model is trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction. This is done in a self-supervised way, requiring only a few demonstrations for each API. The tool utilizes OpenAI Embeddings 68 and FAISS 69, a vector database, to embed and search through documents efficiently. The literature search process involves embedding documents and queries into vectors and searching for the top k passages in the documents. Once relevant passages have been identified, the tool creates a summary of each passage in relation to the query. These summaries are incorporated into the prompt, allowing the language model to generate an informed answer. The tool can also serve as a starting point when the model receives a prompt that it cannot address or is uncertain about the appropriate tool to use. Integrating this tool enables the language model to expand its knowledge base, simplify the procedure of solving common scientiﬁc tasks, and verify the precision and dependability of the information it offers. The paper highlights the potential of this tool for routine scientiﬁc tasks, while also including references to relevant papers."
+    },
+    "sources": [
+      "P5.pdf",
+      "P4.pdf",
+      "P9.pdf",
+      "P3.pdf",
+      "P1.pdf"
+    ],
+    "gemini_judge": {
+      "model": "gemini-2.5-flash",
+      "thinking_process": [
+        "Step 1: Received initial answer from local TinyLlama model.",
+        "Step 2: Constructed evaluation prompt with original query, retrieved context, and initial answer.",
+        "Step 3: Sent evaluation prompt to Gemini 2.5 Flash for judging.",
+        "Step 4: Parsed Gemini response to determine if initial answer is PERFECT or needs refinement.",
+        "Step 5: Initial answer was NOT perfect. Gemini provided a refined answer."
+      ],
+      "final_answer": "The paper \"Toolformer: Language Models Can Teach Themselves to Use Tools\" by Timo Schick, Jane Dwivedi-Yu, Roberto Dessì, et al. addresses the challenge of giving language models (LMs) the ability to use external tools like search engines or calculators, which LMs paradoxically struggle with despite their advanced capabilities. Existing methods either require extensive human annotations or are limited to task-specific settings. The authors propose Toolformer, a model that enables LMs to teach themselves to use external tools via simple APIs in a self-supervised way, requiring only a handful of demonstrations for each API. Toolformer is trained to determine which APIs to call, when to call them, what arguments to pass, and how to effectively incorporate the results into future token prediction."
+    }
+  },
+  {
+    "id": "b4fcbd52-4f36-4291-b08e-daf5aee87463",
+    "timestamp": "2026-02-27T14:14:01.991207+00:00",
+    "question": "can you explain and summarize this paper like a one paragraph Literature Summary - REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS",
+    "local_llm": {
+      "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "thinking_process": [
+        "Step 1: Loaded FAISS vector store from 'Embeddings'.",
+        "Step 2: Retrieved top 10 chunks via semantic search for the query.",
+        "Step 3: Collected context from 10 chunks across 3 relevant document(s): ['P4.pdf', 'P6.pdf', 'P7.pdf'].",
+        "Step 4: Loaded local LLM model TinyLlama/TinyLlama-1.1B-Chat-v1.0 on CPU.",
+        "Step 5: Constructed system + user prompt with retrieved context.",
+        "Step 6: Generated initial answer using greedy decoding (do_sample=False)."
+      ],
+      "initial_answer": "The paper \"ReAct: Synergizing Reasoning and Acting in Language Models\" presents a novel prompt-based paradigm called ReAct, which combines reasoning and acting in language models for general task solving. ReAct prompts LLMs to generate both verbal reasoning traces and actions pertaining to a task in an interleaved manner, allowing the model to perform dynamic reasoning to create, maintain, and adjust high-level plans for acting (reason to act), while also interacting with external environments (e.g. Wikipedia) to incorporate additional information into reasoning (act to reason). The paper presents several experiments on ReAct, including scaling up the paradigm to train and operate on more tasks and combining it with complementary paradigms like reinforcement learning. The paper also presents ReAct's unique features, including intuitive and easy-to-design prompts, generality, and flexibility, and its ability to work for diverse tasks with distinct action spaces and reasoning needs. The paper's Literature Summary provides a brief overview of the paper's main contributions and their significance in the field of language modeling."
+    },
+    "sources": [
+      "P4.pdf",
+      "P6.pdf",
+      "P7.pdf"
+    ],
+    "gemini_judge": {
+      "model": "gemini-2.5-flash",
+      "thinking_process": [
+        "Step 1: Received initial answer from local TinyLlama model.",
+        "Step 2: Constructed evaluation prompt with original query, retrieved context, and initial answer.",
+        "Step 3: Sent evaluation prompt to Gemini 2.5 Flash for judging.",
+        "Step 4: Parsed Gemini response to determine if initial answer is PERFECT or needs refinement.",
+        "Step 5: Initial answer was NOT perfect. Gemini provided a refined answer."
+      ],
+      "final_answer": "The paper \"ReAct: Synergizing Reasoning and Acting in Language Models\" introduces ReAct, a novel prompt-based paradigm that synergizes reasoning and acting in language models for general task solving. ReAct prompts LLMs to generate interleaved verbal reasoning traces and actions, enabling dynamic reasoning to plan and adjust actions (\"reason to act\") and interaction with external environments (e.g., Wikipedia) to incorporate information into reasoning (\"act to reason\"). Extensive experiments across diverse benchmarks demonstrate ReAct's advantage in a few-shot learning setup over approaches that isolate reasoning or action generation. The work also presents systematic ablations, analyzes ReAct's limitations under prompting, and explores initial fine-tuning experiments showing its potential for improvement with additional training data. ReAct offers unique features such as intuitive and easy-to-design prompts, generality, flexibility to work for diverse tasks, and performant and robust generalization."
+    }
+  },
+  {
+    "id": "e068ebd4-8210-4325-9049-ef56a3872a20",
+    "timestamp": "2026-02-27T14:16:17.025674+00:00",
+    "question": "can you explain and summarize this paper like a one paragraph Literature Summary - Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "local_llm": {
+      "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "thinking_process": [
+        "Step 1: Loaded FAISS vector store from 'Embeddings'.",
+        "Step 2: Retrieved top 10 chunks via semantic search for the query.",
+        "Step 3: Collected context from 10 chunks across 3 relevant document(s): ['P7.pdf', 'P3.pdf', 'P6.pdf'].",
+        "Step 4: Loaded local LLM model TinyLlama/TinyLlama-1.1B-Chat-v1.0 on CPU.",
+        "Step 5: Constructed system + user prompt with retrieved context.",
+        "Step 6: Generated initial answer using greedy decoding (do_sample=False)."
+      ],
+      "initial_answer": "The paper proposes a novel approach called Reflexion, which uses verbal reinforcement learning to help agents learn from prior failings. Reflexion converts binary or scalar feedback from the environment into verbal feedback in the form of a textual summary, which is then added as additional context for the LLM agent in the next episode. This self-reflective feedback acts as a'semantic' gradient signal, providing the agent with a concrete direction to improve upon, helping it learn from prior mistakes to perform better on the task. The paper presents a novel framework called Actor The Actor is built upon a large language model (LLM) that is specifically prompted to generate the necessary text and actions conditioned on the state observations. The Evaluator component evaluates the performance of the Actor by assessing the quality of the generated text, while the Evaluator component plays a crucial role in assessing the quality of the generated text. The paper also presents a memory component called Mem that provides additional context to the Actor, allowing it to learn from a wider range of scenarios. The paper concludes that Reflexion can address some of the challenges faced in interpreting and aligning large language models, such as interpretability and alignment."
+    },
+    "sources": [
+      "P7.pdf",
+      "P3.pdf",
+      "P6.pdf"
+    ],
+    "gemini_judge": {
+      "model": "gemini-2.5-flash",
+      "thinking_process": [
+        "Step 1: Received initial answer from local TinyLlama model.",
+        "Step 2: Constructed evaluation prompt with original query, retrieved context, and initial answer.",
+        "Step 3: Sent evaluation prompt to Gemini 2.5 Flash for judging.",
+        "Step 4: Parsed Gemini response to determine if initial answer is PERFECT or needs refinement.",
+        "Step 5: Initial answer was NOT perfect. Gemini provided a refined answer."
+      ],
+      "final_answer": "The paper introduces Reflexion, a novel framework that uses verbal reinforcement learning to help language agents learn from prior failings without updating weights, thereby addressing the extensive training samples and expensive fine-tuning typically required by traditional reinforcement learning methods. Reflexion converts binary or scalar feedback from the environment into verbal feedback in the form of a textual summary, which is then added as additional context for the Large Language Model (LLM) agent in the next episode. This self-reflective feedback acts as a 'semantic' gradient signal, guiding the agent to improve and learn from past mistakes. The framework comprises an Actor, built upon an LLM that generates text and actions, capable of exploring models like Chain of Thought and ReAct, and includes a memory component for additional context. An Evaluator component also plays a crucial role in assessing performance, and the authors suggest that this \"verbal\" reinforcement learning approach could address challenges in interpretability and alignment of LLMs."
+    }
+  },
+  {
+    "id": "8beadd7e-03f2-425b-ab0c-48fa8f778133",
+    "timestamp": "2026-02-27T14:18:06.336688+00:00",
+    "question": "can you explain and summarize this paper like a one paragraph Literature Summary - MLGym: A New Framework and Benchmark for Advancing AI Research Agents",
+    "local_llm": {
+      "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "thinking_process": [
+        "Step 1: Loaded FAISS vector store from 'Embeddings'.",
+        "Step 2: Retrieved top 10 chunks via semantic search for the query.",
+        "Step 3: Collected context from 10 chunks across 1 relevant document(s): ['P8.pdf'].",
+        "Step 4: Loaded local LLM model TinyLlama/TinyLlama-1.1B-Chat-v1.0 on CPU.",
+        "Step 5: Constructed system + user prompt with retrieved context.",
+        "Step 6: Generated initial answer using greedy decoding (do_sample=False)."
+      ],
+      "initial_answer": "The paper introduces MLGym, a Gym environment for evaluating and developing AI Research Agents, and MLGym-Bench, a suite of diverse open-ended AI research tasks for evaluating LLM agents. The paper presents the capability levels for AI Research Agents, including Level 5: Long-Term Research Agenda, Level 4: Long-Term Research Breakthroughs, and Level 3: Long-Term Research Agenda. The paper also introduces MLGym and MLGym-Bench, a new framework and benchmark for evaluating and developing LLM agents on AI research tasks. The paper highlights the differences between MLGym and related frameworks and benchmarks, including MLGym-Bench, which provides a Gym interface for AI Research Agents, and MLGym-Bench, which includes tasks that require research on algorithms in multiple domains such as RL, game theory, or SAT. The paper also introduces MLGym and MLGym-Bench, a new framework and benchmark for evaluating and developing LLM agents on AI research tasks. The paper provides an overview of MLGym and MLGym-Bench, including their mechanics, mechanics behindMLGym-Bench, and their evaluation, and presents their experimental setup and results. The paper concludes with a discussion of limitations and future extensions, including the development of additional evaluations of automated AI research capabilities, tailored to the workflow of researchers training frontier models."
+    },
+    "sources": [
+      "P8.pdf"
+    ],
+    "gemini_judge": {
+      "model": "gemini-2.5-flash",
+      "thinking_process": [
+        "Step 1: Received initial answer from local TinyLlama model.",
+        "Step 2: Constructed evaluation prompt with original query, retrieved context, and initial answer.",
+        "Step 3: Sent evaluation prompt to Gemini 2.5 Flash for judging.",
+        "Step 4: Parsed Gemini response to determine if initial answer is PERFECT or needs refinement.",
+        "Step 5: Initial answer was NOT perfect. Gemini provided a refined answer."
+      ],
+      "final_answer": "This paper introduces MLGym, a novel Gym environment for evaluating and developing AI Research Agents, and MLGym-Bench, a complementary suite of diverse open-ended AI research tasks designed for assessing LLM agents. As the first Gym environment for machine learning tasks, MLGym facilitates research into reinforcement learning algorithms for training such agents, while MLGym-Bench includes tasks requiring algorithmic research in domains like RL, game theory, and SAT. The authors' contributions include the creation of MLGym and MLGym-Bench, the proposal of a new evaluation metric for comparing agents across tasks, and an extensive evaluation of frontier LLMs using their benchmark. MLGym-Bench focuses on Level 1 of defined AI research agent capability levels, and both components are open-sourced to promote understanding, research, and transparency in AI research capabilities, despite acknowledging their current limitations and encouraging further development."
+    }
+  },
+  {
+    "id": "01dd46e0-561f-4219-bc8d-644f2eed4807",
+    "timestamp": "2026-02-27T14:19:20.589960+00:00",
+    "question": "can you explain and summarize this paper like a one paragraph Literature Summary - Galactica: A Large Language Model for Science",
+    "local_llm": {
+      "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "thinking_process": [
+        "Step 1: Loaded FAISS vector store from 'Embeddings'.",
+        "Step 2: Retrieved top 10 chunks via semantic search for the query.",
+        "Step 3: Collected context from 10 chunks across 1 relevant document(s): ['P9.pdf'].",
+        "Step 4: Loaded local LLM model TinyLlama/TinyLlama-1.1B-Chat-v1.0 on CPU.",
+        "Step 5: Constructed system + user prompt with retrieved context.",
+        "Step 6: Generated initial answer using greedy decoding (do_sample=False)."
+      ],
+      "initial_answer": "In this paper, the authors introduce Galactica, a large language model that can store, combine, and reason about scientiﬁc knowledge. They train the model on a large scientiﬁc corpus of papers, reference material, knowledge bases, and many other sources. They outperform existing models on a range of scientiﬁc tasks, including technical knowledge probes such as LaTeX equations, and reasoning. Galactica also performs well on reasoning, outperforming the latest GPT-3 by 68.2% on technical knowledge probes. The paper discusses the significance of Galactica in addressing information overload in scientiﬁc progress and its potential for improving scientific discovery. The paper also provides a Literature Summary that summarizes the main points of the paper."
+    },
+    "sources": [
+      "P9.pdf"
+    ],
+    "gemini_judge": {
+      "model": "gemini-2.5-flash",
+      "thinking_process": [
+        "Step 1: Received initial answer from local TinyLlama model.",
+        "Step 2: Constructed evaluation prompt with original query, retrieved context, and initial answer.",
+        "Step 3: Sent evaluation prompt to Gemini 2.5 Flash for judging.",
+        "Step 4: Parsed Gemini response to determine if initial answer is PERFECT or needs refinement.",
+        "Step 5: Initial answer was NOT perfect. Gemini provided a refined answer."
+      ],
+      "final_answer": "The paper introduces Galactica, a large language model designed to store, combine, and reason about scientific knowledge, aiming to address the challenge of information overload in scientific progress. Trained on an extensive scientific corpus including papers, reference materials, and knowledge bases, Galactica demonstrates superior performance across various scientific tasks. It significantly outperforms existing models on technical knowledge probes, such as LaTeX equations, beating GPT-3 by 68.2% to 49.0%. Galactica also excels in reasoning tasks, outperforming Chinchilla, and on downstream scientific NLP tasks like MMLU and other QA benchmarks, where it surpasses other open language models and larger models such as Gopher 280B. Furthermore, Galactica surprisingly performs well on general NLP tasks, showing strong capabilities on 57 BIG-bench tasks."
+    }
+  },
+  {
+    "id": "8e63882f-61fe-4c41-ad28-e536da0eebb7",
+    "timestamp": "2026-02-27T14:20:20.989544+00:00",
+    "question": "can you explain and summarize this paper like a one paragraph Literature Summary - BioGPT: Generative Pre-trained Transformer for Biomedical Text Generation and Mining",
+    "local_llm": {
+      "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "thinking_process": [
+        "Step 1: Loaded FAISS vector store from 'Embeddings'.",
+        "Step 2: Retrieved top 10 chunks via semantic search for the query.",
+        "Step 3: Collected context from 10 chunks across 2 relevant document(s): ['P10.pdf', 'P3.pdf'].",
+        "Step 4: Loaded local LLM model TinyLlama/TinyLlama-1.1B-Chat-v1.0 on CPU.",
+        "Step 5: Constructed system + user prompt with retrieved context.",
+        "Step 6: Generated initial answer using greedy decoding (do_sample=False)."
+      ],
+      "initial_answer": "In this paper, the authors propose BioGPT, a domain-specific generative pre-trained Transformer language model pre-trained on 15M PubMed abstracts corpus. They demonstrate that BioGPT achieves state-of-the-art results on four biomedical NLP tasks: end-to-end relation extraction on BC5CDR, KD-DTI, DDI, and question answering on PubMedQA. They also demonstrate the capability of biomedical text generation of BioGPT compared to standard GPT trained on general domain. The paper proposes BioGPT as a domain-speciﬁc generative Transformer language model for biomedical text generation and mining. They apply BioGPT to six biomedical NLP tasks: end-to-end relation extraction on BC5CDR, KD-DTI, DDI, question answering on PubMedQA, document classiﬁcation on HoC, and mining of biomedical terms. They also apply the pre-trained BioGPT to downstream tasks, such as end-to-end relation extraction, question answering, document classiﬁcation, and text generation. The paper concludes that BioGPT is a promising tool for biomedical text generation and mining."
+    },
+    "sources": [
+      "P10.pdf",
+      "P3.pdf"
+    ],
+    "gemini_judge": {
+      "model": "gemini-2.5-flash",
+      "thinking_process": [
+        "Step 1: Received initial answer from local TinyLlama model.",
+        "Step 2: Constructed evaluation prompt with original query, retrieved context, and initial answer.",
+        "Step 3: Sent evaluation prompt to Gemini 2.5 Flash for judging.",
+        "Step 4: Parsed Gemini response to determine if initial answer is PERFECT or needs refinement.",
+        "Step 5: Initial answer was NOT perfect. Gemini provided a refined answer."
+      ],
+      "final_answer": "The paper introduces BioGPT, a domain-specific generative pre-trained Transformer language model, developed to address the limitation of existing biomedical models like BioBERT, which lack generative capabilities despite excelling in discriminative tasks. BioGPT is pre-trained on 15 million PubMed abstracts for biomedical literature text generation and mining. Evaluated on six biomedical NLP tasks—comprising end-to-end relation extraction on BC5CDR, KD-DTI, and DDI; question answering on PubMedQA; document classification on HoC; and text generation—BioGPT achieved state-of-the-art results on four benchmarks (BC5CDR, KD-DTI, DDI, and PubMedQA), setting new records with specific high F1 scores and accuracy. The model also demonstrated superior ability in generating fluent biomedical literature compared to standard GPT-2 models trained on general domains."
+    }
+  }
+]

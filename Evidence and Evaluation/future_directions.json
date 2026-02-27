@@ -1,0 +1,52 @@
+{
+  "future_directions": [
+    {
+      "direction_id": "Direction 1",
+      "title": "Robotic Integration for Autonomous Wet Lab Experimentation",
+      "gap": "The AI Scientist (P1) excels at code-based experiments but notes future advances are needed for robotic automation in wet labs. ChemCrow (P4) uses tools for chemical tasks but lacks physical execution.",
+      "approach": "Integrate an 'AI Scientist' (P1) agent with a robotic arm control system (e.g., ROS) and computer vision (e.g., YOLO) for object detection and manipulation of lab equipment. The agent translates experimental plans into robot actions, guided by sensor feedback.",
+      "evaluation": "Measure the success rate and chemical yield/purity of autonomously conducted multi-step chemical synthesis experiments, compared to human performance, using a standardized set of organic reaction benchmarks."
+    },
+    {
+      "direction_id": "Direction 2",
+      "title": "Collective Reflexive Tool Learning in Multi-Agent Systems",
+      "gap": "Toolformer (P5) enables LMs to self-supervise tool usage, and Reflexion (P6) allows agents to learn from failures. However, existing multi-agent systems (P2, P1) lack collective, adaptive tool learning from shared experience.",
+      "approach": "Develop a multi-agent system where individual agents use ReAct (P7) to interact with environments and generate 'verbal feedback' from failed actions. A central meta-agent aggregates these Reflexion (P6) summaries to refine shared tool APIs and adapt collective tool-use strategies via preference learning.",
+      "evaluation": "Evaluate the system's emergent tool-use efficiency and problem-solving success on open-ended algorithmic tasks within the MLGym-Bench (P8), measuring improvement in AUP scores over sequential research episodes."
+    },
+    {
+      "direction_id": "Direction 3",
+      "title": "Proactive Causal Inference for Hallucination Prevention in RAG",
+      "gap": "PaperQA (P3) significantly reduces hallucinated citations, but its RAG approach is primarily reactive. Galactica (P9) focuses on knowledge storage, yet LLMs still face challenges with subtly misleading information or incorrect causal reasoning.",
+      "approach": "Extend PaperQA's (P3) modular RAG pipeline with a causal inference module that analyzes retrieved scientific texts for causal relationships and potential confounding factors. This module proactively flags unsupported causal claims or inconsistencies before generating an answer using structural causal models.",
+      "evaluation": "Develop a 'CausalSciQA' benchmark containing scientific questions requiring causal reasoning and a mix of supportive/misleading evidence. Measure the precision and recall of correctly identifying and mitigating hallucinated causal claims."
+    },
+    {
+      "direction_id": "Direction 4",
+      "title": "Value-Aligned Scientific Discovery with Human-Adaptive Oversight",
+      "gap": "The AI Scientist (P1) identifies ethical concerns like arbitrary code execution and resource misuse, recommending sandboxing. ChemCrow (P4) also highlights significant misuse risks. A more proactive value alignment mechanism is needed beyond mere containment.",
+      "approach": "Integrate a reward model, fine-tuned using Direct Preference Optimization (DPO) on human feedback regarding ethical scientific practices and safety, into 'The AI Scientist' (P1) agent. This model guides ideation and experimental design, while a human-adaptive oversight system dynamically adjusts intervention points based on risk assessment.",
+      "evaluation": "Measure the frequency of 'unsafe' actions (e.g., attempts to bypass resource limits, ethical violations) in a sandboxed MLGym (P8) environment. Track human override rates on proposed research plans, aiming for fewer interventions over time while maintaining research novelty."
+    },
+    {
+      "direction_id": "Direction 5",
+      "title": "Adaptive Multidisciplinary Agentic Knowledge Integration",
+      "gap": "Current domain-specific LLMs like BioGPT (P10) and ChemCrow (P4) are specialized. 'The AI Scientist' (P1) aims for generalization but lacks dynamic adaptation across vastly different domains beyond ML, hindering true multidisciplinary discovery.",
+      "approach": "Develop a meta-learning framework for a base scientific LLM (e.g., Galactica, P9-informed) that learns to dynamically retrieve and integrate domain-specific knowledge graphs (P2) and specialized toolsets (P4) based on the problem context. This allows seamless adaptation to novel, interdisciplinary scientific challenges.",
+      "evaluation": "Assess performance on new multidisciplinary scientific challenge benchmarks, comprising questions requiring synthesis from two or more distinct scientific domains (e.g., chemical biology). Evaluate knowledge transfer efficiency and accuracy on an extended LitQA (P3) or MLGym-Bench (P8) tailored for interdisciplinary problems."
+    }
+  ],
+  "total_directions": 5,
+  "paper_references": {
+    "P1": "P1.pdf",
+    "P2": "P2.pdf",
+    "P3": "P3.pdf",
+    "P4": "P4.pdf",
+    "P5": "P5.pdf",
+    "P6": "P6.pdf",
+    "P7": "P7.pdf",
+    "P8": "P8.pdf",
+    "P9": "P9.pdf",
+    "P10": "P10.pdf"
+  }
+}

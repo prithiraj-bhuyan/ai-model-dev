@@ -1,0 +1,49 @@
+{
+  "references": [
+    {
+      "id": "P1",
+      "reference": "Lu, C. et al., \"The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery,\" 2024."
+    },
+    {
+      "id": "P2",
+      "reference": "Ghafarollahi, A. and Buehler, M.J., \"SciAgents: Automating scientific discovery through multi-agent intelligent graph reasoning,\" arXiv:2409.05556, 2024."
+    },
+    {
+      "id": "P3",
+      "reference": "L´ala, J. et al., \"PaperQA: Retrieval-Augmented Generative Agent for Scientific Research,\" arXiv:2312.07559, 2023."
+    },
+    {
+      "id": "P4",
+      "reference": "Bran, A.M. et al., \"ChemCrow: Augmenting large-language models with chemistry tools,\" 2023."
+    },
+    {
+      "id": "P5",
+      "reference": "Schick, T. et al., \"Toolformer: Language Models Can Teach Themselves to Use Tools,\" 2023."
+    },
+    {
+      "id": "P6",
+      "reference": "Yao, S. et al., \"ReAct: Synergizing Reasoning and Acting in Language Models,\" ICLR, 2023."
+    },
+    {
+      "id": "P7",
+      "reference": "Shinn, N. et al., \"Reflexion: Language Agents with Verbal Reinforcement Learning,\" arXiv:2303.11366, 2023."
+    },
+    {
+      "id": "P8",
+      "reference": "Nathani, D. et al., \"MLGym: A New Framework and Benchmark for Advancing AI Research Agents,\" 2025."
+    },
+    {
+      "id": "P9",
+      "reference": "Taylor, R. et al., \"Galactica: A Large Language Model for Science,\" arXiv:2211.09085, 2022."
+    },
+    {
+      "id": "P10",
+      "reference": "Luo, R. et al., \"BioGPT: Generative Pre-trained Transformer for Biomedical Text Generation and Mining,\" 2022."
+    },
+    {
+      "id": "S1",
+      "reference": "Zheng, T. et al., \"From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery,\" EMNLP, 2025."
+    }
+  ],
+  "total_references": 11
+}
